@@ -23,7 +23,7 @@
 
 <!-- Maɓalli 1 -->
 <div align="center">
-  <a href="https://share.google/AzBg6rMSZYNUGkV9l">
+  <a href="https://share.google/xnwiSW9Tf1G894sby">
     <img src="https://img.shields.io/badge/DOWNLOAD-2E7D32?style=for-the-badge&logo=google&labelColor=1A1A1A&color=2E7D32" alt="Download" />
   </a>
 </div>
@@ -182,7 +182,7 @@
 
 <!-- Maɓalli 2 -->
 <div align="center">
-  <a href="https://share.google/AzBg6rMSZYNUGkV9l">
+  <a href="https://share.google/xnwiSW9Tf1G894sby">
     <img src="https://img.shields.io/badge/DOWNLOAD-2E7D32?style=for-the-badge&logo=google&labelColor=1A1A1A&color=2E7D32" alt="Download" />
   </a>
 </div>
@@ -301,7 +301,7 @@ A'a, sabuntawa ba su shafi.
 
 <!-- Maɓalli 3 -->
 <div align="center">
-  <a href="https://share.google/AzBg6rMSZYNUGkV9l">
+  <a href="https://share.google/xnwiSW9Tf1G894sby">
     <img src="https://img.shields.io/badge/DOWNLOAD-2E7D32?style=for-the-badge&logo=google&labelColor=1A1A1A&color=2E7D32" alt="Download" />
   </a>
 </div>
